@@ -12,9 +12,9 @@ clone:
       partial: false
 when:
   - event: push
-    branch: [main, "ci/packaging/*"]
+    branch: main
   - event: manual
-    branch: [main, "ci/packaging/*"]
+    branch: main
 steps:
   - name: devcontainer
     image: bash

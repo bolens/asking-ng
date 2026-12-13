@@ -40,9 +40,8 @@ revert PR. This repository has no product runtime or versioned artifact release.
 ## Actual editor packaging
 
 The dedicated `build01` VM uses a capacity-one local backend. Packaging runs only
-for reviewed `ci/packaging/*` candidate pushes, protected main and explicit manual
-runs. Promote an independently reviewed exact PR head before requiring its
-`ci/woodpecker/push/packaging` status; PR code does not automatically enter this
-trusted persistent runner. Publishing credentials are absent. The controller
+on protected main pushes and explicit main manual runs. The server requires
+mandatory repository, event and main labels; PR code does not automatically enter
+this trusted persistent runner. Publishing credentials are absent. The controller
 serializes Grove host memory with lin02 and drains an agent before shutdown.
-Hosted Devcontainer remains active until native candidate and genuine-main proof.
+Hosted Devcontainer remains active until genuine native main packaging passes.
