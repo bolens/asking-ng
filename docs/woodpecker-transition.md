@@ -36,3 +36,13 @@ automation does not discover them. The retained GitHub action references have
 weekly grouped Dependabot monitoring; actual update execution is separate evidence.
 Updates need a reviewed PR and genuine native evidence. Recover by corrective or
 revert PR. This repository has no product runtime or versioned artifact release.
+
+## Actual editor packaging
+
+The dedicated `build01` VM uses a capacity-one local backend. Packaging runs only
+for reviewed `ci/packaging/*` candidate pushes, protected main and explicit manual
+runs. Promote an independently reviewed exact PR head before requiring its
+`ci/woodpecker/push/packaging` status; PR code does not automatically enter this
+trusted persistent runner. Publishing credentials are absent. The controller
+serializes Grove host memory with lin02 and drains an agent before shutdown.
+Hosted Devcontainer remains active until native candidate and genuine-main proof.

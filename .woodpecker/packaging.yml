@@ -12,8 +12,8 @@ clone:
       partial: false
 when:
   - event: push
-    branch: main
-  - event: [pull_request, manual]
+    branch: [main, "ci/packaging/*"]
+  - event: manual
 steps:
   - name: devcontainer
     image: bash
