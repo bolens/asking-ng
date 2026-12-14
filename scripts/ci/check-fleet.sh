@@ -10,6 +10,7 @@ export GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null
 root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)
 test "$(git -C "$root" rev-parse --show-toplevel)" = "$root"
 cd -- "$root"
+python3 -m unittest discover -s tests -p 'test_*.py'
 scratch=$(mktemp -d)
 trap 'rm -rf -- "$scratch"' EXIT
 export PIP_NO_CACHE_DIR=1 npm_config_cache="$scratch/npm-cache"

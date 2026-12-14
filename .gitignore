@@ -21,3 +21,6 @@ Desktop.ini
 !/.vscode/launch.json
 !/.vscode/*.code-snippets
 !/.vscode/README.md
+
+# Invocation-owned native automation reports.
+tests/test-artifacts/
