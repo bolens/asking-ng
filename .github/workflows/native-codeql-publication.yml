@@ -43,11 +43,11 @@ jobs:
       - name: Collect only opaque native CodeQL packets
         run: |
           set -euo pipefail
-          base=https://raw.githubusercontent.com/bolens/.github/dabb63ee0f19c7f81c36b6fc8e5de628dff4ea0f/scripts
+          base=https://raw.githubusercontent.com/bolens/.github/5a2d1b061011e855f8c8f392433132b4f495c0d2/scripts
           curl --fail --silent --show-error --proto '=https' "$base/native-reports.py" --output "$RUNNER_TEMP/native-codeql/collector.py"
           curl --fail --silent --show-error --proto '=https' "$base/publish-native-codeql.py" --output "$RUNNER_TEMP/native-codeql/publisher.py"
-          echo '43b7967c22e6e01e022c1a4a4c96dd40139b14881155d9d3e6f5c8204ee5a6f7  '"$RUNNER_TEMP/native-codeql/collector.py" | sha256sum --check --strict
-          echo '0999a443e9093181e2239dd568f1cfad0a5cf934cdaed1fa19a5b7ce5019c4cb  '"$RUNNER_TEMP/native-codeql/publisher.py" | sha256sum --check --strict
+          echo '9dae8ee616fd3c852054b4b8a63686d0cf8ad5dd87ed2fbff264a49f053a0b88  '"$RUNNER_TEMP/native-codeql/collector.py" | sha256sum --check --strict
+          echo '11098e1061aad8a585c4c1e7d61d21d0faaee08c868367f679123b5dc601e809  '"$RUNNER_TEMP/native-codeql/publisher.py" | sha256sum --check --strict
           python3 "$RUNNER_TEMP/native-codeql/collector.py" collect --repo 27 --label codeql-actions \
             --output "$RUNNER_TEMP/native-codeql/reports" \
             --state "$RUNNER_TEMP/native-codeql/state/collection.json" \

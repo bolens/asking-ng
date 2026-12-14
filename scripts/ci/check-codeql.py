@@ -9,8 +9,8 @@ import subprocess
 import tempfile
 import urllib.request
 
-COMMIT = 'dabb63ee0f19c7f81c36b6fc8e5de628dff4ea0f'
-MANIFEST_SHA = 'cb4cc75577ae38a29452204008926eddb4ac24e92d9cdadc779573d1fc8e13ad'
+COMMIT = '5a2d1b061011e855f8c8f392433132b4f495c0d2'
+MANIFEST_SHA = '555fe6e38193e5b58c2bb92db7655ab21f87c5de8bfb16ef2d67c132dcf8e62b'
 FILES = {'scripts/ci/run-native-codeql.sh', 'scripts/ci/run-native-command.py',
          'scripts/ci/native_process.py', 'scripts/ci/archive-reports.py', 'scripts/native-reports.py'}
 LIMIT = 256 * 1024
