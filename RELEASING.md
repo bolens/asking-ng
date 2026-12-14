@@ -22,8 +22,9 @@ product-specific release process when the repository gains deliverable artifacts
 ## Branch protection
 
 The default branch requires pull requests, resolved conversations, linear
-history, and an up-to-date branch with the native Woodpecker check and retained
-Devcontainer result passing. These rules also apply to administrators;
+history, and an up-to-date branch with these native checks passing:
+`ci/woodpecker/pr/woodpecker`, `ci/woodpecker/pr/codeql-actions` and
+`ci/woodpecker/push/packaging`. These rules also apply to administrators;
 force pushes and branch deletion are disabled. Zero approving reviews are
 required because this is a solo-maintainer repository; review the complete diff
 before merging.
@@ -45,7 +46,7 @@ generated and imported surfaces retain their dedicated validation.
 
 [Portable automation](docs/woodpecker-transition.md) runs source lint, managed
 Spec Kit integrity, actionlint and offline zizmor on Woodpecker. Require its
-native current-head status and every applicable devcontainer check before
-squash merge, then verify genuine main. GitHub keeps manual validation fallbacks,
+current-head source, CodeQL and image acceptance statuses before squash merge,
+then verify genuine main. GitHub keeps manual validation fallbacks,
 scheduled/explicit updates and metadata assignment. This is automation evidence,
 not product coverage, and creates no product release.
